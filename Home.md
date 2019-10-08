@@ -12,3 +12,12 @@
 - Create differents classes to implement the interface.<br/>
 - Create factory classe to get instance by passing the instance type.<br/>
 </p> 
+
+**3. Decorator pattern**
+<p>
+This pattern allows you to add new functionality to an existing object without changing its structure.<br/>
+- Create an interface that will be implemented by differents classes.<br/>
+- Create differents classes to implement the interface.<br/>
+- Create abstract class implement the interface in order to override methods .<br/>
+- Create decorator class to extends this abstract class which wraps the original class and provides additional functionality keeping class methods signature intact.<br/>
+</p> 
